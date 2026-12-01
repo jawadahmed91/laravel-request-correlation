@@ -1,0 +1,21 @@
+{
+    "name": "jawadahmed91/laravel-request-correlation",
+    "description": "Per-request correlation IDs with Laravel Context",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": "^8.3",
+        "laravel/framework": "^13.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^12.0"
+    },
+    "autoload": {
+        "classmap": [
+            "CorrelateRequests.php"
+        ]
+    },
+    "scripts": {
+        "test": "phpunit --bootstrap vendor/autoload.php CorrelateRequestsTest.php"
+    }
+}
